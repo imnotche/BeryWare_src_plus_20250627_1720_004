@@ -1,0 +1,59 @@
+-----English is translated from Japanese text using Deepl. There may be some awkward phrasing.-----
+
+
+----------[Japanese]----------
+1.BeryWareについて
+　　このクライアントはminecraftのバージョン1.21.1用に開発されたクライアントであり、meteor clientのforkのクライアントであり、meteor client公式とは一切関係ない。
+
+2.BeryWareが取得する情報について
+  BeryWareは他の普通のmodとちがいutility modのため、多くの情報を取得するが、その情報は一切devloperや第三者が取得することはありません。
+  Githubなどでソースコードは公開されていませんが、developerに直接連絡することでソースコードを得ることが可能なので、心配な人、または確認をしたいひとはソースコードを確認することをおすすめします。
+
+3.ソースコードの取得について
+　　ソースコードは非公開ですが、developerに直接連絡することでスースコードがもらえます。
+　　その際にもしdeveloperとは全く関係のないひとからソースを渡された場合はそれ本物を信用しないでください。だれかが改造したものを配っている可能性があります。
+　　そのようなことを可能な限り防ぐためにBeryWareのdiscordサーバーで確かな情報を確認することをおすすめします。
+　　　　念の為2025年6月21日午前1時37分現在のdeveloperのdiscordのユーザー名、ユーザーIDを記載しておく。ただしこれは他人によって改ざんされる可能性があるためdiscordサーバーでの確認を強くおすすめする
+　　　　　　developer :　2
+　　　　　　　　　　　　　UserName:shorelineclientbeta
+　　　　　　　　　　　　　UserID:1085306975052636181
+　　　　　　　　　　　　　
+　　　　　　　　　　　　　UserName:mom0day0
+　　　　　　　　　　　　　UserID:1258293421290815488
+
+4.Releaseについて
+　　リリースは2つ目の数字が変わるごとに更新します
+
+5.Betaについて
+　　Betaは3つ目の数字が変わるごとに更新します
+
+最終更新:2025/6/21/1:42
+
+
+----------[English]----------
+1. About BeryWare
+  This client was developed for Minecraft version 1.21.1 and is a fork of the Meteor client. It is not affiliated with the official Meteor client in any way.
+
+2. Information collected by BeryWare
+  Unlike other ordinary mods, BeryWare is a utility mod and collects a lot of information, but this information is not accessed by developers or third parties.
+  Although the source code is not publicly available on GitHub, it is possible to obtain it by contacting the developer directly. We recommend that those who are concerned or wish to verify the information review the source code.
+
+3. Obtaining the Source Code
+  The source code is not publicly available, but it can be obtained by contacting the developer directly.
+  If you receive the source code from someone unrelated to the developer, do not trust it. There is a possibility that someone may be distributing a modified version.  
+　　To prevent this as much as possible, we recommend confirming reliable information on the BeryWare Discord server.  
+　　　　For reference, we have listed the developer's Discord username and user ID as of 1:37 AM on 21 June 2025. However, as this information may be tampered with by others, we strongly recommend confirming it on the Discord server.  
+　　　　　　Developer: 2
+　　　　　　　　　　　　　UserName:shorelineclientbeta  
+　　　　　　　　　　　　　UserID:1085306975052636181  
+　　　　　　　　　　　　　  
+　　　　　　　　　　　　　UserName:mom0day0  
+　　　　　　　　　　　　　UserID:1258293421290815488
+
+4. About releases
+　　Releases are updated each time the second digit changes
+
+5. About beta versions
+　　Beta versions are updated each time the third digit changes
+
+Last updated: 2025/6/21/1:42

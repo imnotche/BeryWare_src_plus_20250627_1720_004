@@ -1,0 +1,5 @@
+moduleの名前をmio clientと同じになるように変更
+新しくclientとbaritoneのカテゴリーを追加
+　　clientのカテゴリーにテストのmoduleとしてhudを追加(test moduleとして作ったため、機能は未完成)
+　　baritoneカテゴリーにこれまでbaritoneが入っているときにworldのカテゴリーに出ていたmoduleをbaritoneに移動
+　　baritoneカテゴリーを読み込ませるだめにダミーのmoduleをついか(機能はbaritoneを入れるための手順を示したもの)

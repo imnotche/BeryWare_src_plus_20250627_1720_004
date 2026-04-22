@@ -1,0 +1,3 @@
+swap managerを追加(gwareのをそのまま使ってるからいつか改良します)
+swap managerを対応させるためにclient config(以降はccと呼ぶ)を改善
+swap managerを必要とするAutoRaidを追加

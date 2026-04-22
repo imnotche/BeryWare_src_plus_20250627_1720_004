@@ -1,0 +1,6 @@
+githubからダウンロードしたソースコードがbuildできない問題を修正
+modmenuでmodを見たときの文章を変更
+クライアントのアイコンを追加
+GuiにBeryWareを追加
+ChatUtilを変更し、notiferのクライアント名を[BeryWare]に変更
+テストとして、config tabにfeedbackTextを表示

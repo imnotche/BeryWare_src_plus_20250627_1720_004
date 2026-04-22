@@ -1,0 +1,25 @@
+前回の0.0.1でテストとしてつくったconfig tabのfeedbackTextを削除
+ソースコードに新しく以下のファイルを作成
+  .change-log
+  |   Beta
+  |   | Version0.0.1.text
+  |   | Version0.0.2.text
+  |   | Version0.0.3.text
+  |   Release
+  .dev
+  |   Reademe.text
+  .idea
+  |   feature
+  |   module
+  |   | Baritone
+  |   | Client
+  |   | Combat
+  |   | Exploit
+  |   | Misc
+  |   | Movement
+  |   | Player
+  |   | Render
+  |   system
+  |   Introduction.text
+launchにdiscordサーバーに入るurlを追加
+client config tabを追加(テストとして作ったため機能はまだない)
